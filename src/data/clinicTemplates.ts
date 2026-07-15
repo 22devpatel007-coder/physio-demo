@@ -166,6 +166,6 @@ export const clinicConfig: ClinicConfig = {
         sunday: 'Sunday: Closed'
       },
       whatsappNumber: '15557892345',
-      mapEmbedUrlUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.734898124!2d-118.4452!3d34.0689!'
+      mapEmbedUrlUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.0298758804!2d-73.9822452!3d40.7613621!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ1JzQxLjAiTiA3M8KwNTgnNTYuMCJX!5e0!3m2!1sen!2sus!4v1234567890'
     }
   };
